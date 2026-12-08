@@ -1,0 +1,6 @@
+{
+  "name": "TB. MALIK TIGA JAYA",
+  "description": "Aplikasi pencatatan stok barang toko bangunan dan pendapatan penjualan harian pribadi untuk TB. MALIK TIGA JAYA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
